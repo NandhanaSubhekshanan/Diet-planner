@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diet Form</title>
+  <link rel="stylesheet" href="C:\Users\Admin\Desktop\diet-plan-app\style.css" />
+</head>
+<body>
+  <form>
+    <div class="header">
+      <img src="C:\Users\Admin\Desktop\diet-plan-app\images.jpg" alt="Health" class="header-image" />
+      <h1 class="form-title">DIET FORM</h1>
+    </div>
+
+    <div class="form-wrapper">
+      <img src="C:\Users\Admin\Desktop\diet-plan-app\ee.jpg" alt="Healthy Habit 1" class="side-image left" />
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label>Name: <input type="text" name="name" /></label><br />
+        <label>Age: <input type="number" name="age" /></label><br />
+        <label>Gender:
+          <input type="radio" name="gender" value="Male" /> Male
+          <input type="radio" name="gender" value="Female" /> Female
+        </label>
+      </fieldset><br />
+
+      <fieldset>
+        <legend>Contact Details</legend>
+        <label>Email: <input type="email" name="email" /></label><br />
+        <label>Phone: <input type="tel" name="phone" /></label>
+      </fieldset><br />
+
+      <fieldset>
+        <legend>Physical Stats</legend>
+        <label>Height (cm): <input type="number" name="height" /></label><br />
+        <label>Weight (kg): <input type="number" name="weight" /></label>
+      </fieldset><br />
+
+      <fieldset>
+        <legend>Diet Preferences</legend>
+        <label><input type="checkbox" name="preference" value="Veg" /> Vegetarian</label><br />
+        <label><input type="checkbox" name="preference" value="Non-Veg" /> Non-Vegetarian</label><br />
+        <label><input type="checkbox" name="preference" value="Vegan" /> Vegan</label>
+      </fieldset><br />
+
+       <!-- Added table -->
+      <div class="table-wrapper">
+        <table border="1" style="margin-top:10px; border-collapse: collapse; width:100%; text-align:center;">
+          <tr>
+           <th>Food Type</th>
+           <th>Calories (per 100g)</th>
+          </tr>
+          <tr>
+            <td>Vegetables</td>
+            <td>25</td>
+          </tr>
+          <tr>
+           <td>Fruits</td>
+           <td>60</td>
+          </tr>
+          <tr>
+            <td>Grains</td>
+            <td>110</td>
+          </tr>
+        </table>
+       </div> 
+</fieldset>
+
+<img src="C:\Users\Admin\Desktop\diet-plan-app\healthy.jpg" alt="Healthy Habit 2" class="side-image left2" />
+
+      <fieldset>
+        <legend>Fitness Goals</legend>
+        <label for="goal">Choose Goal:</label>
+        <select name="goal" id="goal">
+          <option value="weight_loss">Weight Loss</option>
+          <option value="weight_gain">Weight Gain</option>
+          <option value="maintain">Maintain Weight</option>
+        </select>
+      </fieldset><br />
+
+      <fieldset>
+        <legend>Medications & Allergies</legend>
+        <label>Medications: <input type="text" name="medications" /></label><br />
+        <label>Allergies: <input type="text" name="allergies" /></label>
+      </fieldset><br />
+     
+<img src="C:\Users\Admin\Desktop\diet-plan-app\7steps.jpg" alt="Healthy Habit 2" class="side-image right2" />
+
+      <fieldset>
+        <legend>Lifestyle & Activity</legend>
+        <label>Smoking: <input type="checkbox" name="smoke" /></label><br />
+        <label>Alcohol: <input type="checkbox" name="alcohol" /></label><br />
+        <label>Water Intake (litres/day): <input type="number" name="water" /></label><br />
+        <label>Physical Activity Level:
+          <select name="activity">
+            <option value="low">Low</option>
+            <option value="moderate">Moderate</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+      </fieldset><br />
+
+      <img src="C:\Users\Admin\Desktop\diet-plan-app\download.jpg" alt="Healthy Habit 2" class="side-image right" />
+
+      <div class="submit-section">
+        <input type="submit" value="Submit" />
+      </div>
+    </div>
+
+    <div class="developer">
+      <img src="C:\Users\Admin\Desktop\diet-plan-app\59 cop.jpg" alt="Developer" class="dev-image" />
+      <p>I have completed my UG in BTech and currently pursuing my PG in Computer Science Engineering.</p>
+    </div>
+  </form>
+</body>
+</html> 

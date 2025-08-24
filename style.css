@@ -1,0 +1,178 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.header-image {
+  width: 100px;
+  height: 100px;
+  margin-right: 20px;
+}
+
+.form-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.form-wrapper {
+  position: relative;
+}
+
+fieldset {
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #2980b9;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+select {
+  padding: 6px;
+  margin-top: 4px;
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.side-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  position: absolute;
+  top: 10px;
+}
+
+.side-image.left {
+  left: -200px;
+}
+
+.side-image.right {
+  right: -200px;
+  top: 400px;
+}
+
+.side-image.left2 {
+  left: -240px;
+  height: auto;
+  border-radius: 5px;
+  top: 950px;
+  width: 180px;
+}
+
+.side-image.right2 {
+  right: -260px;
+  height: auto;
+  border-radius: 5px;
+  top: 1500px;
+  width: 200px;
+}
+
+.submit-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.developer {
+  display: flex;
+  align-items: center;
+  margin-top: 40px;
+  gap: 20px;
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.dev-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #3498db;
+}
+
+/* Table aligned with fieldset styling */
+.table-wrapper {
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #fff;
+}
+
+/* Table itself */
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Table headers */
+.table-wrapper th {
+  background-color: #3498db;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Table cells */
+.table-wrapper td {
+  border-top: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Alternate row effect */
+.table-wrapper tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Row hover */
+.table-wrapper tr:hover {
+  background-color: #eaf4fc;
+  transition: background 0.3s ease;
+}
